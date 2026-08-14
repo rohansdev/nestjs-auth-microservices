@@ -293,7 +293,7 @@ pnpm --filter profile-service start:dev
 2. Register it in the corresponding controller.
 3. Update the gateway if the route should be exposed externally.
 4. If it is a protected route, ensure the JWT guard is applied and the token is valid.
-5. Rebuild and test with curl or Postman.
+5. Rebuild and test with Requestly API Client, Postman or curl.
 
 ## License
 
