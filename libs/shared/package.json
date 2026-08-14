@@ -1,0 +1,10 @@
+{
+  "name": "@auth-profile/shared",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "main": "src/index.ts",
+  "author": "Rohan Sehgal <sehgalrohan32@gmail.com>",
+  "license": "ISC",
+  "packageManager": "pnpm@10.30.3"
+}
